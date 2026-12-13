@@ -1,16 +1,29 @@
-# React + Vite
+# CareerFlow - Job Application Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 1. Project Name and Description
+**CareerFlow** is a full-stack web application designed to help job seekers track their applications, manage interview stages, and organize their job search workflow. It solves the common problem of losing track of applications across multiple platforms by providing a centralized, intuitive dashboard.
 
-Currently, two official plugins are available:
+## 2. Features and Functionality
+- **Dashboard Stats:** Real-time overview of application statuses (Applied, Interviewing, Offer, Rejected).
+- **CRUD Operations:** Create, Read, Update, and Delete job applications seamlessly.
+- **Status Filtering:** Filter applications by status to focus on specific stages of the job hunt.
+- **Form Validation:** Client-side and server-side validation to ensure data integrity.
+- **Responsive UI:** Modern, dark-mode interface optimized for all screen sizes.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 3. Technologies Used
+- **Frontend:** React.js (Vite), Axios, CSS3
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB (Mongoose)
+- **Tools:** Git, GitHub, VS Code, Code0 AI Extension
 
-## React Compiler
+## 4. Application Architecture
+The application follows a decoupled client-server architecture:
+- **Frontend (React):** Handles UI rendering, state management, and user interactions. Communicates with the backend via RESTful API calls using Axios.
+- **Backend (Express/Node):** Serves as the API layer, handling business logic, request validation, and database operations.
+- **Database (MongoDB):** Stores job application data using Mongoose schemas with strict validation rules.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 5. Setup and Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ilyas-p/careerflow-tracker.git
+   cd careerflow-tracker
